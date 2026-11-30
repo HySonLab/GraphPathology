@@ -3,6 +3,8 @@
 **GraphPathology enables geometry-aware reconstruction of spatial transcriptomics from sparse molecular measurements**
 Truong-Son Hy, University of Alabama at Birmingham.
 
+**Preprint:** https://arxiv.org/pdf/2611.34999
+
 **Latest manuscript:** [Combined paper + SI](manuscript/journal_revision/transformer_egnn/GraphPathology_Combined_Manuscript_Transformer_EGNN.pdf) · [Article only](manuscript/journal_revision/transformer_egnn/GraphPathology_Article_Only_Transformer_EGNN.pdf) · [Supplement](manuscript/journal_revision/transformer_egnn/GraphPathology_Supplementary_Transformer_EGNN.pdf) · [Editable sources and build guide](manuscript/journal_revision/transformer_egnn/README.md)
 
 GraphPathology investigates how spatial measurement geometry, histology representations and graph learning affect reconstruction of spatial transcriptomics from sparse molecular observations. Controlled experiments in 22 patients emphasize the importance of where molecular measurements are collected, alongside how predictions are computed.
@@ -79,3 +81,15 @@ python -m graphpathology verify-archive --historical --report outputs/archive-au
 ## Citation and terms
 
 Use the manuscript title and author above; [CITATION.cff](CITATION.cff) supplies citation metadata. HEST, HER2ST, Wu, Bassiouni and upstream model weights retain their own terms. See the [release guide](docs/RELEASES.md) for artifact-specific distribution conditions. Raw tissue data and upstream pretrained encoder weights are not redistributed in this repository. The project software is licensed under the [MIT License](LICENSE). This software license does not override separate terms for datasets, pretrained models, model artifacts or other third-party materials; Phikon model weights remain private pending clarification of redistribution permissions.
+
+```bibtex
+@misc{hy2026graphpathologyenablesgeometryawarereconstruction,
+      title={GraphPathology enables geometry-aware reconstruction of spatial transcriptomics from sparse molecular measurements}, 
+      author={Truong-Son Hy},
+      year={2026},
+      eprint={2611.34999},
+      archivePrefix={arXiv},
+      primaryClass={q-bio.QM},
+      url={https://arxiv.org/abs/2611.34999}, 
+}
+```
